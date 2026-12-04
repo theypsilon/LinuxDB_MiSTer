@@ -1,0 +1,12 @@
+{
+    "db_id":"theypsilon/LinuxDB",
+    "files":{},
+    "folders":{},
+    "linux":{
+        "hash":"1f7bf2a4ae7bfed1b51085efa8bf784e",
+        "size":135177725,
+        "url":"https://github.com/MiSTer-devel/Distribution_MiSTer/releases/download/all_releases/linux_release_20261203.7z",
+        "version":"261203"
+    },
+    "timestamp":1796374423
+}
